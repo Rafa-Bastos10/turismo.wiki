@@ -4,7 +4,7 @@
 <ol>
 
     <li><a href="inicio.html" rel="noopener noreferrer" ><h3>INÍCIO</h3></a></li>
-    <li><a href="sobre.html" rel="noopener noreferrer"><h3>SOBRE PARATY</h3></a></li>
+    <li><a href="sobre.html" rel="noopener noreferrer"><h3>SOBRE</h3></a></li>
     <li><a href="hospedagem.html" rel="noopener noreferrer"><h3>HOSPEDAGEM</h3></a></li>
     <li><a href="gastronomia.html" rel="noopener noreferrer"><h3>GASTRONOMIA</h3></a></li>
      <li><a href="dicas.html" rel="noopener noreferrer"><h3>DICAS</h3></a></li>
