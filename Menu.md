@@ -7,7 +7,7 @@
     <li><a href="sobre.html" rel="noopener noreferrer"><h3>SOBRE</h3></a></li>
     <li><a href="hospedagem.html" rel="noopener noreferrer"><h3>HOSPEDAGEM</h3></a></li>
     <li><a href="gastronomia.html" rel="noopener noreferrer"><h3>GASTRONOMIA</h3></a></li>
-     <li><a href="dicas.html" rel="noopener noreferrer"><h3>DICAS</h3></a></li>
+     <li><a href="passeios.html" rel="noopener noreferrer"><h3>Passeios</h3></a></li>
     <li><a href="contato.html" rel="noopener noreferrer" ><h3>CONTATO</h3></a></li>
 
 </ol>
